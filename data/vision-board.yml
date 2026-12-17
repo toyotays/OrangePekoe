@@ -59,6 +59,14 @@
   image: /vision/tiles/groundtour.webp
   imageAlt: 海と山を望む道で地図を広げ、深緑のGTカーと旅を続ける二人の水彩イラスト
 
+- id: hondajet-kobe
+  title: 神戸空港から、仲間とホンダジェットで出かける
+  label: FLY WITH FRIENDS
+  caption: ホンダジェットを神戸空港に駐機しておき、必要なときに仲間と飛び立つ。移動の時間も、一緒に楽しむ。
+  category: Travel
+  status: dream
+  size: text
+
 - id: paragliding
   title: パラグライダー
   label: FLY FREE
